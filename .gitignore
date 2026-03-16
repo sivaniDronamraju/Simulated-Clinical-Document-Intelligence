@@ -201,6 +201,13 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 
+
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints
+.env
+logs/
 # Marimo
 marimo/_static/
 marimo/_lsp/
