@@ -1,0 +1,15 @@
+{
+    "model_name": "facebook/bart-large-mnli",
+    "task": "zero-shot classification",
+    "labels": [
+        "infection",
+        "cardiovascular",
+        "neurology",
+        "trauma",
+        "liver",
+        "other"
+    ],
+    "dataset_size": 408,
+    "version": "v0.4.0",
+    "timestamp": "2026-03-19T21:22:25.522449"
+}
